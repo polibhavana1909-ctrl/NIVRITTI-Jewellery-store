@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="55%" stop-color="#F2EBDD"/>
+      <stop offset="100%" stop-color="#DFD0B7"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DC9B"/>
+      <stop offset="45%" stop-color="#C6A15B"/>
+      <stop offset="100%" stop-color="#8C6629"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#E7E1D4"/>
+      <stop offset="100%" stop-color="#B8AE9B"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1A050C" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect x="22" y="22" width="556" height="556" fill="none" stroke="rgba(73,15,32,0.2)" stroke-width="1"/>
+  <rect x="30" y="30" width="540" height="540" fill="none" stroke="rgba(73,15,32,0.2)" stroke-width="0.6" stroke-dasharray="4 6"/>
+  <text x="300" y="64" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" letter-spacing="4" fill="#6B4E44">SIDE PROFILE VIEW</text>
+  <g filter="url(#glow)">
+    <g>
+    <line x1="110" y1="365" x2="490" y2="365" stroke="#C6A15B" stroke-opacity="0.35" stroke-dasharray="3 5"/>
+    <path d="M150 365 Q300 175 450 365 Z" fill="url(#gold)" opacity="0.26" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M190 365 Q300 225 410 365" fill="none" stroke="url(#gold)" stroke-width="7"/>
+    <circle cx="300" cy="222" r="22" fill="#8A1632" stroke="url(#gold)" stroke-width="5"/>
+    <line x1="478" y1="220" x2="478" y2="365" stroke="#DFC388" stroke-width="1.2"/>
+    <line x1="470" y1="220" x2="486" y2="220" stroke="#DFC388" stroke-width="1.2"/>
+    <line x1="470" y1="365" x2="486" y2="365" stroke="#DFC388" stroke-width="1.2"/>
+    <text x="300" y="410" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" letter-spacing="2" fill="#FAF5EB" opacity="0.82">ELEVATION &amp; RELIEF DEPTH (HARAM)</text>
+  </g>
+  </g>
+  <text x="300" y="530" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="22" fill="#38221D">Hampi Pillar Long Chain Haram</text>
+  <text x="300" y="556" text-anchor="middle" font-family="Manrope, sans-serif" font-size="10" letter-spacing="2.2" fill="#6B4E44" opacity="0.85">SIDE ELEVATION · NIV-LN-019</text>
+</svg>

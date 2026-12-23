@@ -1,0 +1,51 @@
+/* ==========================================================================
+   NIVRITTI — UNIFIED LUXURY DESIGN SYSTEM TOKENS
+   One cohesive heritage house palette across Gold, Diamond & Bridal collections.
+   ========================================================================== */
+
+:root {
+  /* Unified NIVRITTI Brand Palette */
+  --burgundy-deep: #490F20;
+  --burgundy-dark: #2B0915;
+  --gold-antique: #C6A15B;
+  --gold-soft: rgba(198, 161, 91, 0.28);
+  --ivory: #FAF5EB;
+  --cream: #F2EBDD;
+  --coffee-brown: #38221D;
+
+  /* Neutral Highlight Surfaces */
+  --soft-white: #FCF9F2;
+  --warm-stone: #E9DEC9;
+
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing Scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 8rem;
+
+  /* Layout */
+  --container-max: 1360px;
+  --nav-height: 78px;
+  --announcement-height: 36px;
+
+  /* Refinement & Elevation */
+  --border-gold: 1px solid rgba(198, 161, 91, 0.34);
+  --border-gold-strong: 1px solid rgba(198, 161, 91, 0.68);
+  --border-coffee: 1px solid rgba(56, 34, 29, 0.14);
+
+  --shadow-luxury: 0 24px 60px rgba(43, 9, 21, 0.22);
+  --shadow-card: 0 14px 36px rgba(43, 9, 21, 0.10);
+
+  /* Motion */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 220ms var(--ease-luxury);
+  --transition-smooth: 450ms var(--ease-luxury);
+  --transition-slow: 750ms var(--ease-luxury);
+}
